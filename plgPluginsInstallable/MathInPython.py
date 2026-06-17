@@ -1,0 +1,21 @@
+import time
+
+def Python():
+    print("i love number 2")
+    time.sleep(1.5)
+    print("2+2=22")
+    time.sleep(1.8)
+    print("22+22=2222")
+    time.sleep(2.2)
+    print("22222+2222222=2222222222222222")
+    time.sleep(4)
+    print("but what if multiplic")
+    time.sleep(2)
+    print("222*2222=22222222222222222222222222222222222222222222222222222222222222222222222222222222222")
+    time.sleep(4)
+    print("AAAAAAAAAAAAAAAAAAAA 222222222222222222222222222222222222")
+    time.sleep(3)
+    print("OOOOOOOOOOOOOOOOOOOOO")
+    time.sleep(5)
+    print("*************************************************************************************")
+    time.sleep(3)
